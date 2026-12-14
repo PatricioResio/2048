@@ -25,4 +25,4 @@ Flechas o W A S D, o deslizar con el dedo / mouse.
 
 ## 📸 Capturas del juego
 
-(./docs/images/screenshot.png)
+![Home](./docs/images/screenshot.png)
